@@ -1,3 +1,23 @@
-node_modules/
+
+# Terraform
+**/.terraform/*
+*.tfstate
+*.tfstate.*
+*.tfplan
+*.tfvars
+
+!*.tfvars.example
+
+crash.log
+crash.*.log
+
+# Local overrides
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# Credentials
 .env
-*.log
+.env.*
+!.env.example

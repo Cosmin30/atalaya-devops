@@ -1,0 +1,13 @@
+
+project_name = "atalaya"
+
+environment = "dev"
+
+location = "Spain Central"
+
+owner = "CD Atalaya DevOps"
+
+extra_tags = {
+  cost_center = "IT"
+  application = "club-platform"
+}
